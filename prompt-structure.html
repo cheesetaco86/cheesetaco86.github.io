@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>提示詞寫不好？用「角色、任務、素材、格式、檢查」五段式，一次拿到能用的答案｜AI SYSTELUME</title>
+<meta name="claude:search" content="AI 實作教學網站，收錄提示詞、Excel 公式、Apps Script 與 Python 自動化、AI 著作權等文章。米白底黑線條的簡潔部落格版面，文章列表加單篇閱讀頁，準備申請 Google AdSense 的內容網站。">
+<meta name="description" content="多數人覺得 AI 回答很空，不是模型不夠強，而是提示詞少了素材和驗收標準。這篇用五段式結構，附可直接複製的範本與前後對照。">
+<link rel="canonical" href="https://cheesetaco86.github.io/prompt-structure.html">
+<meta property="og:title" content="提示詞寫不好？用「角色、任務、素材、格式、檢查」五段式，一次拿到能用的答案｜AI SYSTELUME">
+<meta property="og:description" content="多數人覺得 AI 回答很空，不是模型不夠強，而是提示詞少了素材和驗收標準。這篇用五段式結構，附可直接複製的範本與前後對照。">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<!-- AdSense: set ADSENSE_CLIENT in build.py, then rebuild -->
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"提示詞寫不好？用「角色、任務、素材、格式、檢查」五段式，一次拿到能用的答案","datePublished":"2026-12-01","author":{"@type":"Organization","name":"AI SYSTELUME"}}</script>
+</head>
+<body>
+<header class="site">
+  <a class="brand" href="index.html"><span class="mark">◐</span> AI SYSTELUME<small>AI 系統研究所</small></a>
+  <nav><a href="index.html">文章</a><a href="about.html">關於</a><a href="https://portaly.cc/systelume" rel="noopener">電子書</a></nav>
+</header>
+<main>
+<article><p class="meta">AI 基礎實作 · 2026-12-01</p><h1>提示詞寫不好？用「角色、任務、素材、格式、檢查」五段式，一次拿到能用的答案</h1><p>很多人第一次用 ChatGPT 或 Claude，都會遇到同一個問題：問題丟進去，得到一篇看起來很完整、實際上什麼都沒說的回答。</p>
+<p>問題通常不在模型，而在提示詞缺了兩樣東西：<strong>素材</strong>和<strong>驗收標準</strong>。AI 不知道你手上有什麼，也不知道你要拿這個答案去做什麼，只好給你一個「對誰都適用」的平均答案。</p>
+<p>這篇整理我們每天實際在用的五段式結構。不用背，照著填就好。</p>
+<h2>五段式結構</h2>
+<table>
+<thead>
+<tr>
+<th>段落</th>
+<th>要回答的問題</th>
+<th>範例</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>角色</td>
+<td>你希望 AI 用什麼專業背景回答？</td>
+<td>你是有十年經驗的採購主管</td>
+</tr>
+<tr>
+<td>任務</td>
+<td>具體要產出什麼？</td>
+<td>幫我寫一封催交貨的信</td>
+</tr>
+<tr>
+<td>素材</td>
+<td>它需要知道哪些事實？</td>
+<td>訂單編號、原定交期、已延誤天數</td>
+</tr>
+<tr>
+<td>格式</td>
+<td>結果長什麼樣子？</td>
+<td>中文、200 字內、條列兩個要求</td>
+</tr>
+<tr>
+<td>檢查</td>
+<td>交出來前要自己確認什麼？</td>
+<td>不可出現威脅語氣；日期要和素材一致</td>
+</tr>
+</tbody>
+</table>
+<p>前四段大家多少會寫，<strong>真正拉開差距的是第五段</strong>。要求 AI 交件前自我檢查，等於幫它加了一道品管，錯誤率會明顯下降。</p>
+<h2>前後對照</h2>
+<p><strong>改善前：</strong></p>
+<blockquote>
+<p>幫我寫一封催貨的信。</p>
+</blockquote>
+<p>得到的會是一封通用範本，你還得自己改掉一半。</p>
+<p><strong>改善後：</strong></p>
+<blockquote>
+<p>你是有十年經驗的採購主管。
+請幫我寫一封催交貨的 Email 給供應商。
+素材：訂單 PO-2026-118，原定 11/20 交貨，目前延誤 12 天，供應商上次回覆「原料缺貨」但沒給新交期。
+格式：中文、200 字內；第一段直接寫出我們的兩個要求（三天內回覆確定交期、提供分批交貨方案），再簡短說明原因。
+交件前請檢查：語氣堅定但不威脅；所有日期與訂單號碼都和素材一致。</p>
+</blockquote>
+<p>這樣寫出來的信，通常改一兩個字就能直接寄。</p>
+<h2>可以直接複製的範本</h2>
+<pre><code>你是【角色】。
+請幫我【任務】。
+
+素材：
+- 【事實 1】
+- 【事實 2】
+
+格式：【語言、字數、段落或表格要求】
+
+交件前請檢查：
+1. 【檢查項目 1】
+2. 【檢查項目 2】
+如果素材不足以完成任務，請先列出你需要我補充的資訊，不要自行假設。
+</code></pre>
+<p>最後一句很重要。加上「不要自行假設」之後，AI 會先回頭問你缺的資訊，而不是編一個看起來合理的數字塞進去。</p>
+<h2>三個常見錯誤</h2>
+<ol>
+<li><strong>素材用形容詞代替事實。</strong>「延誤很久」對 AI 沒有用，「延誤 12 天」才有用。</li>
+<li><strong>一次塞太多任務。</strong> 寫信、做表、翻譯放在同一個提示詞裡，品質會一起下降。拆成三輪，每輪做一件事。</li>
+<li><strong>沒有說明用途。</strong> 同一份摘要，給主管看和給客戶看寫法完全不同。多加一句「這是要給主管十秒內看完的」，結果會差很多。</li>
+</ol>
+<h2>小結</h2>
+<p>好的提示詞不是寫得長，而是讓 AI 不需要猜。下次覺得 AI 回答很空，先檢查：素材給了嗎？檢查標準寫了嗎？補上這兩段，通常就解決八成的問題。</p><p class="byline">作者：AI SYSTELUME 編輯部</p></article><aside class="cta"><p>想要完整的實作專案、範本和原始碼？</p><a class="btn" href="https://portaly.cc/systelume" rel="noopener">看 AI 一人公司實戰系列電子書</a></aside>
+</main>
+<footer class="site">
+  <nav><a href="about.html">關於我們</a><a href="contact.html">聯絡我們</a><a href="privacy.html">隱私權政策</a></nav>
+  <p>© 2026 AI SYSTELUME｜AI 系統研究所</p>
+</footer>
+</body>
+</html>
