@@ -95,7 +95,7 @@ def build():
     ebook = ("https://portaly.cc/systelume/product/EKWkYgvfsrKk2NYgClaF",
              "想從零做出自己的第一個數位商品？整本照實作順序寫，附範例檔與檢查表。",
              "看《一個人用 AI 做出第一個數位商品》（NT$199）")
-    script_slugs = {"python-batch-rename", "excel-formula-with-ai", "gmail-attachments-to-drive", "contract-review-table"}
+    script_slugs = {"python-batch-rename", "excel-formula-with-ai", "gmail-attachments-to-drive", "contract-review-table", "google-sheets-query"}
 
     # articles
     for a in arts:
